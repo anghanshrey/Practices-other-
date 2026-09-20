@@ -1,5 +1,7 @@
-Name,Age,Fare,City
-Alice,21,23000,New York
-Bob,20,21000,Sun Francisco
-Charlie,25,18000,Paris
-David,22,13000,London
+Name,Age,Fare,City,Gender,Class
+Alice,21,23000,New York,Female,Open
+Bob,35,21000,San Francisco,Male,ST
+Charlie,25,18000,Paris,Male,OBC
+David,42,13000,London,Male,Open
+Esha,31,27000,Ahmedabad,Female,OBC
+Frank,28,19000,Mumbai,Male,ST
